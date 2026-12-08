@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de hielo FREEZY.">
+  <title>Productos | FREEZY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="FREEZY inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <span id="systemStatus" class="system-status checking" role="status" aria-live="polite"><span class="system-status-dot"></span><span class="system-status-text">Verificando sistema...</span></span>
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="productos.html" class="nav-link active">Productos</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+      <a href="contacto.html" class="nav-link">Contacto</a>
+      <a href="pedido.html" class="nav-cta">Realizar pedido (<span data-cart-count>0</span>) <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section products-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">NUESTROS PRODUCTOS</span><h2>El hielo ideal para<br><em>cada momento.</em></h2></div>
+        <p>Encuentra la presentación que necesitas. Selecciona tus productos y luego revisa tu pedido.</p>
+      </div>
+      <div id="productGrid" class="product-grid"><div class="loading">Cargando productos...</div></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <p>© <span id="year"></span> FREEZY. Todos los derechos reservados.</p>
+    <a href="index.html">Volver arriba ↑</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

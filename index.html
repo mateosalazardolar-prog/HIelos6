@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hielo de calidad para tus bebidas, eventos y negocios.">
+  <title>FREEZY | Hielo de calidad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="FREEZY inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <span id="systemStatus" class="system-status checking" role="status" aria-live="polite">
+        <span class="system-status-dot"></span>
+        <span class="system-status-text">Verificando sistema...</span>
+      </span>
+      <a href="index.html" class="nav-link active">Inicio</a>
+      <a href="productos.html" class="nav-link">Productos</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+      <a href="contacto.html" class="nav-link">Contacto</a>
+      <a href="pedido.html" class="nav-cta">Realizar pedido (<span data-cart-count>0</span>) <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> FRESCURA QUE SE SIENTE</span>
+        <h1>El toque frío<br>que tu día <em>necesita.</em></h1>
+        <p>Hielo de calidad, preparado para acompañar tus bebidas, eventos y negocios. Frescura confiable, justo cuando la necesitas.</p>
+        <div class="hero-actions"><a class="button primary" href="productos.html">Ver productos <span>→</span></a><a class="button secondary" href="contacto.html">Contáctanos</a></div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span><b>Calidad y frescura</b><small>Para cada ocasión</small></span><span class="proof-divider"></span><span><b>Atención cercana</b><small>Pedidos fáciles</small></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="ice-cube cube-back"></div><div class="ice-cube cube-main"><span>❄</span></div>
+        <div class="ice-cube cube-small"></div>
+        <div class="floating-tag"><span>❄</span><div><b>100% frescura</b><small>En cada bolsa</small></div></div>
+        <div class="art-caption">FRÍO · LIMPIO · CONFIABLE</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>❄</span><p><b>Frescura garantizada</b><small>Calidad en cada entrega</small></p></div>
+      <div><span>◈</span><p><b>Para toda ocasión</b><small>Hogar, eventos y negocios</small></p></div>
+      <div><span>↗</span><p><b>Pedido sencillo</b><small>Solicita en pocos pasos</small></p></div>
+    </section>
+
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a><p>© <span id="year"></span> FREEZY. Todos los derechos reservados.</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>

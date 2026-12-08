@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Realiza tu pedido con FREEZY.">
+  <title>Mi pedido | FREEZY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="FREEZY inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <span id="systemStatus" class="system-status checking" role="status" aria-live="polite"><span class="system-status-dot"></span><span class="system-status-text">Verificando sistema...</span></span>
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="productos.html" class="nav-link">Productos</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+      <a href="contacto.html" class="nav-link">Contacto</a>
+      <a href="pedido.html" class="nav-cta">Realizar pedido (<span data-cart-count>0</span>) <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="order-section section">
+      <div class="order-intro"><span class="eyebrow">COMPRA FÁCIL</span><h2>Haz tu pedido<br><em>en unos pasos.</em></h2><p>Completa tus datos y selecciona los productos. Nuestro equipo podrá contactarte para confirmar disponibilidad y entrega.</p><div class="order-note">ⓘ El envío y la forma de pago se coordinan al confirmar el pedido.</div></div>
+      <form id="orderForm" class="order-form">
+        <h3>Datos del pedido</h3>
+        <div class="form-grid"><label>Nombre completo<input name="name" required placeholder="Tu nombre"></label><label>Teléfono / WhatsApp<input name="phone" required placeholder="Ej. 70000000"></label></div>
+        <label>Dirección de entrega<input name="address" required placeholder="Zona, calle y referencia"></label>
+        <label>Productos y cantidades <span class="hint">(agrégalos desde la sección Productos)</span><div id="cartItems" class="cart-items">Aún no agregaste productos.</div></label>
+        <label>Nota adicional <textarea name="notes" rows="3" placeholder="Fecha, horario u otra indicación (opcional)"></textarea></label>
+        <div class="form-total"><span>Total estimado</span><b id="cartTotal">Bs 0.00</b></div>
+        <button class="button primary submit-button" type="submit">Enviar pedido <span>→</span></button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <p>© <span id="year"></span> FREEZY. Todos los derechos reservados.</p>
+    <a href="index.html">Volver arriba ↑</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con FREEZY.">
+  <title>Contacto | FREEZY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="FREEZY inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <span id="systemStatus" class="system-status checking" role="status" aria-live="polite"><span class="system-status-dot"></span><span class="system-status-text">Verificando sistema...</span></span>
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="productos.html" class="nav-link">Productos</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+      <a href="contacto.html" class="nav-link active">Contacto</a>
+      <a href="pedido.html" class="nav-cta">Realizar pedido (<span data-cart-count>0</span>) <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact section">
+      <div><span class="eyebrow">ESTAMOS PARA AYUDARTE</span><h2>¿Listo para<br><em>refrescar tu día?</em></h2><p>Comunícate con nosotros para consultas, pedidos grandes o atención a negocios.</p></div>
+      <div class="contact-card">
+        <span class="contact-icon">✉</span>
+        <div><small>ESCRÍBENOS</small><b>Atención al cliente</b><p>Agrega aquí tu número de WhatsApp y correo empresarial.</p></div>
+        <a href="pedido.html" class="button light">Hacer un pedido →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <p>© <span id="year"></span> FREEZY. Todos los derechos reservados.</p>
+    <a href="index.html">Volver arriba ↑</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
